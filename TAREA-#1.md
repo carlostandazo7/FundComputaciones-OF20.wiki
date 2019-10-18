@@ -1,7 +1,4 @@
-# UNIVERSIDAD TECNICA PARTICULAR DE LOJA 
-# UTPL
-## FUNDAMENTOS COMPUTACIONALES
-## Carlos Tandazo
+# Ejemplos de Algoritmos
 ### TAREA #1
 **Proponer al menos 3 algoritmos que resuelvan actividades de la vida cotidiana.**
 * Hacer el almuerzo.
