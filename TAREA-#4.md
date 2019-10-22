@@ -17,9 +17,8 @@
 
 ### Desarrollar los ejercicios del libro Felipe Ramirez. Capitulo 5, pag 83 -Ejercicios 05.01 - 05.02 (1,2,3)
 ### Desarrollar los ejercicios del libro Farrell. Capitulo 2, pag 79 -Ejercicios 1,2,3
+![Foto 1](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/ima2.jpeg)
 
-![Foto 1](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/foto%201.jpg)
-
-![Foto 2](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/foto2.jpg)
+![Foto 2](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/ima.jpeg)
 
 ![Foto 3](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/foto3.jpg)
