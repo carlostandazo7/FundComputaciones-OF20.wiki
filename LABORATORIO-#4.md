@@ -22,3 +22,7 @@
 ![Foto 2](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/ima.jpeg)
 
 ![Foto 3](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/foto3.jpg)
+
+![Foto 4](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/Foto%204.jpg)
+
+![Foto 5](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/Foto%206.jpg)
