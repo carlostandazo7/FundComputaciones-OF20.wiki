@@ -53,5 +53,39 @@
 
 3. Haga un algoritmo que dado dos números determine si uno es divisor del otro.
 
+![cap14](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/14.png)
 
+4. Escriba un algoritmo para calcular el valor de la presión en libras por pulgada cuadrada (psi)
 
+![cap15](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/15.png)
+
+5. Construya un algoritmo que reciba como datos de entrada tres números enteros, y regrese como dato de salida de un mensaje que diga si esos tres números enteros pueden ser las medidas de los lados de un triángulo rectángulo.
+
+![cap16](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/16.png)
+
+7. Escriba un algoritmo que le pida al usuario que introduzca dos números. Si el primer número introducido es mayor que el segundo, el programa deberá imprimir el mensaje "El primer número es mayor"; de lo contrario deberá imprimir el mensaje "El primer número es menor". Puede su algoritmo introduciendo los números 5 y 8 y luego usando los números 11 y 2. ¿Qué piensa que desplegará su algoritmo si los dos números introducidos son iguales? Pruebe este caso.
+
+![cap17](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/17.png)
+
+8. La tolerancia de componentes críticos en un sistema se determina por la aplicación de acuerdo con la siguiente tabla.
+
+![cap18](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/18.png)
+
+10. Escriba un programa que lea tres enteros y emita un mensaje que indique si están o no en orden númerico.
+
+![cap19](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/19.png)
+
+11. Escriba una sentencia Si-Sino que clasifique un entero en una de las siguientes categorías y escriba un mensaje adecuado.
+
+![cap20](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/20.png)
+
+14. Escriba un algoritmo que clasifique un entero leído del teclado de acuerdo a los siguientes puntos.
+* Si es 30 mayor, o negativo, visualice un mensaje en ese sentido.
+* Si es un número primo, potencia de 2 o un número compuesto, visualice el mensaje correspondiente.
+* Si es 0 o 1, muestre "cero" o "unidad", según corresponda.
+
+![cap21](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/21.png)
+
+18. Haga un programa que reciba como entrada tres números y diga si alguno que sea múltiplo de los otros dos; en caso afirmativo debe decir cual es.
+
+![cap22](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/22.png)
