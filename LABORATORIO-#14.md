@@ -36,17 +36,17 @@
 
 **3) Determine el valor de la variable total después que se ejecuta cada uno de los siguientes ciclos.**
 
-a.
+a. ![1](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/imagen1.png)
 
-b.
+b. ![2](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/imagen2.png)
 
-c.
+c. ![3](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/imagen3.png)
 
-d.
+d. ![4](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/imagen4.png)
 
-e.
+e. ![5](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/imagen5.png)
 
-f.
+f. ![6](https://github.com/carlostandazo7/FundComputaciones-OF20/blob/master/imagen6.png)
 
 **4) Escriba un algoritmo que calcule y visualice el mas grande, el mas pequeño y la media de N números. El valor N se solicitará al principio del algoritmo y los números serán introducidos por el usuario.
 Entrada: 1 2 3 2 3 5
